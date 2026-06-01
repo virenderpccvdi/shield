@@ -128,7 +128,7 @@ jobs:
           fetch-depth: 0  # full history required for complete secret scan
 
       - name: Run Gitleaks
-        uses: gitleaks/gitleaks-action@v2.3.9
+        uses: gitleaks/gitleaks-action@v3.0.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITLEAKS_ENABLE_COMMENTS: false   # don't comment on PRs — just fail the check
